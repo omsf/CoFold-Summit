@@ -78,7 +78,7 @@ h2.text-center::after { margin-left: auto; margin-right: auto; }
 .cf-hero-bg {
   position: absolute;
   inset: 0;
-  background-image: url('./assets/venue/hero-bg.jpg');
+  background-image: url('./assets/venue/hero-bg.webp');
   background-size: cover;
   background-position: center center;
   opacity: 0.28;
