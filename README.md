@@ -25,21 +25,21 @@ cofold/
 ├── CNAME                   # GitHub Pages custom domain
 └── assets/
     ├── images/
-    │   ├── speaker-placeholder.svg   # Fallback shown when a speaker photo is missing
-    │   ├── omsf-teal.svg             # OMSF logo (teal, sourced from omsf/omsf.github.io)
-    │   ├── omsf.png                  # OMSF logo (original green, kept for reference)
-    │   ├── sponsor-amd.png           # AMD sponsor logo
-    │   ├── sponsor-apheris.png       # Apheris sponsor logo
-    │   └── sponsor-sandbox.png       # SandboxAQ sponsor logo
+    │   ├── speaker-placeholder.webp   # Fallback shown when a speaker photo is missing
+    │   ├── omsf-teal.webp             # OMSF logo (teal, sourced from omsf/omsf.github.io)
+    │   ├── omsf.webp                  # OMSF logo (original green, kept for reference)
+    │   ├── sponsor-amd.webp           # AMD sponsor logo
+    │   ├── sponsor-apheris.webp       # Apheris sponsor logo
+    │   └── sponsor-sandbox.webp       # SandboxAQ sponsor logo
     ├── speakers/
-    │   └── firstname-lastname.jpg    # Speaker headshots (conference photos)
+    │   └── firstname-lastname.webp    # Speaker headshots (conference photos)
     ├── venue/
-    │   ├── hero-bg.jpg               # Hero section background (group waving photo)
-    │   ├── group-photo.jpg           # Featured group photo in gallery
-    │   ├── group-photo-2.jpg         # Alternate group photo
-    │   ├── venue1-3.jpg              # Venue/courtyard photos
-    │   ├── session1-2.jpg            # Session-in-progress photos
-    │   └── networking.jpg            # Reception/networking photo
+    │   ├── hero-bg.webp               # Hero section background (group waving photo)
+    │   ├── group-photo.webp           # Featured group photo in gallery
+    │   ├── group-photo-2.webp         # Alternate group photo
+    │   ├── venue1-3.webp              # Venue/courtyard photos
+    │   ├── session1-2.webp            # Session-in-progress photos
+    │   └── networking.webp            # Reception/networking photo
     └── openFold-logo/                # OpenFold brand assets (black/blue/white, png/svg)
 ```
 
@@ -59,7 +59,7 @@ Search `index.html` for the current year (`2026`) and city (`Barcelona`) and upd
 
 ### Adding / Replacing Speakers
 
-1. Drop the headshot into `assets/speakers/` using the naming convention `firstname-lastname.jpg` (lowercase, hyphens, no spaces).
+1. Drop the headshot into `assets/speakers/` using the naming convention `firstname-lastname.webp` (lowercase, hyphens, no spaces).
 2. In `index.html`, find the speaker's `<img>` tag and update the `src` to match.
 3. Each speaker card follows this pattern:
 
@@ -67,8 +67,8 @@ Search `index.html` for the current year (`2026`) and city (`Barcelona`) and upd
 <div class="col-sm-6 col-md-4 col-lg-3">
   <div class="speaker-card h-100 text-center p-4">
     <div class="speaker-photo-md mx-auto mb-3">
-      <img src="./assets/speakers/firstname-lastname.jpg" alt="Full Name"
-           onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
+      <img src="./assets/speakers/firstname-lastname.webp" alt="Full Name"
+           onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.webp'">
     </div>
     <h5 class="mb-1">Full Name</h5>
     <p class="text-muted small mb-0">Affiliation</p>
@@ -80,7 +80,7 @@ Search `index.html` for the current year (`2026`) and city (`Barcelona`) and upd
 </div>
 ```
 
-The `onerror` attribute automatically falls back to `speaker-placeholder.svg` if a photo file is missing — so it's safe to add a speaker card before the photo is ready.
+The `onerror` attribute automatically falls back to `speaker-placeholder.webp` if a photo file is missing — so it's safe to add a speaker card before the photo is ready.
 
 ### Adding Talk Titles Back
 
@@ -119,7 +119,7 @@ Drop new logo files into `assets/images/` and update the image `src` attributes 
 
 ### Updating the Hero Background
 
-Replace `assets/venue/hero-bg.jpg` with the new photo. The image is displayed with `object-fit: cover` and a dark overlay — portrait or landscape both work, but photos with a clear focal point in the upper half look best (controlled by `background-position: center top` in `custom.css`).
+Replace `assets/venue/hero-bg.webp` with the new photo. The image is displayed with `object-fit: cover` and a dark overlay — portrait or landscape both work, but photos with a clear focal point in the upper half look best (controlled by `background-position: center top` in `custom.css`).
 
 ### Updating Organizer Photos
 
@@ -127,10 +127,10 @@ Organizer headshots follow the same naming convention as speakers and live in `a
 
 | Person | File |
 |---|---|
-| Woody Sherman | `woody-sherman.jpg` |
-| Mallory Tollefson | `mallory-tollefson.jpg` |
-| Felicitas Von Peter | `felicitas-von-peter.svg` (OMSF icon placeholder — replace with photo when available) |
-| Karmen Condic-Jurkic | `karmen-condic-jurkic.jpg` |
+| Woody Sherman | `woody-sherman.webp` |
+| Mallory Tollefson | `mallory-tollefson.webp` |
+| Felicitas Von Peter | `felicitas-von-peter.webp` (OMSF icon placeholder — replace with photo when available) |
+| Karmen Condic-Jurkic | `karmen-condic-jurkic.webp` |
 
 ---
 
