@@ -63,6 +63,47 @@ h2.text-center::after { margin-left: auto; margin-right: auto; }
 .navbar .nav-link { color: #adb5bd !important; transition: color .2s; }
 .navbar .nav-link:hover { color: var(--cf-blue) !important; }
 
+/* ── YEAR TABS (navbar) ──────────────────────────────── */
+.cf-year-tabs {
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+  background: rgba(255,255,255,.08);
+  border-radius: 8px;
+  margin-left: auto;
+  margin-right: .75rem;
+}
+
+.cf-year-tab {
+  color: #adb5bd;
+  text-decoration: none;
+  font-size: .8rem;
+  font-weight: 600;
+  letter-spacing: .5px;
+  padding: .25rem .8rem;
+  border-radius: 6px;
+  transition: background .2s, color .2s;
+}
+
+.cf-year-tab:hover { color: #fff; background: rgba(255,255,255,.08); }
+.cf-year-tab.active { background: var(--cf-blue); color: #fff; }
+
+@media (min-width: 992px) {
+  .cf-year-tabs { margin-right: 0; }
+}
+
+/* ── ARCHIVE BANNER ──────────────────────────────────── */
+.cf-archive-banner {
+  background: #fff8e1;
+  border-bottom: 1px solid #ffe08a;
+  color: #6d4c00;
+  font-size: .8rem;
+  padding: .55rem 0;
+  text-align: center;
+}
+
+.cf-archive-banner a { color: #6d4c00; font-weight: 600; margin-left: .4rem; }
+
 /* ── HERO ────────────────────────────────────────────── */
 .cf-hero {
   position: relative;
@@ -179,6 +220,17 @@ h2.text-center::after { margin-left: auto; margin-right: auto; }
 
 .cf-btn:hover { background: #2589c4; color: #fff; transform: translateY(-2px); }
 
+.cf-btn-outline {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,.55);
+  color: #fff;
+  padding: .6rem 1.6rem;
+  border-radius: 5px;
+  transition: background .2s, border-color .2s, transform .15s;
+}
+
+.cf-btn-outline:hover { background: rgba(255,255,255,.1); border-color: #fff; color: #fff; transform: translateY(-2px); }
+
 /* ── ABOUT ───────────────────────────────────────────── */
 .about-card {
   background: #fff;
@@ -258,6 +310,18 @@ h2.text-center::after { margin-left: auto; margin-right: auto; }
   transform: translateY(-5px);
   box-shadow: 0 10px 32px rgba(0,0,0,.12);
 }
+
+/* Placeholder card for a speaker slot not yet announced */
+.speaker-card.speaker-tbd {
+  cursor: default;
+  background: transparent;
+  box-shadow: none;
+  border: 2px dashed #ced4da;
+}
+
+.speaker-card.speaker-tbd:hover { transform: none; box-shadow: none; }
+.speaker-card.speaker-tbd img { opacity: .6; }
+.speaker-card.speaker-tbd h5 { color: #6c757d; }
 
 .talk-title {
   color: var(--cf-blue);
@@ -354,6 +418,14 @@ h2.text-center::after { margin-left: auto; margin-right: auto; }
 }
 
 .agenda-table { margin-bottom: 0; }
+
+.agenda-table td.agenda-session-header {
+  background: linear-gradient(90deg, var(--cf-navy), var(--cf-blue));
+  color: #fff;
+  font-family: 'Abril Fatface', serif;
+  letter-spacing: .5px;
+  padding: .7rem 1rem;
+}
 
 .agenda-table thead th {
   background: #f1f3f5;
@@ -476,6 +548,32 @@ h2.text-center::after { margin-left: auto; margin-right: auto; }
 .cf-lightbox-close:hover { opacity: 1; }
 
 .gallery-group-photo { cursor: pointer; }
+
+/* ── PAST SUMMITS ────────────────────────────────────── */
+.past-summit-card {
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 2px 16px rgba(0,0,0,.07);
+  color: inherit;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.past-summit-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 32px rgba(0,0,0,.12);
+  color: inherit;
+}
+
+.past-summit-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.past-summit-card h4::after { display: none; }
 
 /* ── FOOTER ──────────────────────────────────────────── */
 footer a { color: #8ba3bc !important; text-decoration: none; }

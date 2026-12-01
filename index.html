@@ -3,24 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="CoFold Summit — Annual Summit on Open-Source Co-Folding Methods in Structural Biology & Drug Discovery">
-  <title>CoFold Summit</title>
+  <meta name="description" content="CoFold Summit 2027, Boston, July 2027. The annual summit on open-source co-folding methods in structural biology & drug discovery">
+  <title>CoFold Summit 2027 &mdash; Boston</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
   <link href="./custom.css" rel="stylesheet">
+  <link rel="icon" href="./favicon.ico" sizes="any">
+  <link rel="icon" href="./assets/favicon/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/favicon/apple-touch-icon.png">
   <link rel="preload" as="image" href="./assets/venue/hero-bg.jpg" fetchpriority="high">
 </head>
 <body>
 
 <!-- ═══════════════════════════════════════════════════════
      NAVBAR
+     The year tabs link to each summit's page. When a new year
+     launches, add a tab for it here and on every archive page.
 ═══════════════════════════════════════════════════════ -->
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
   <div class="container">
-    <a class="navbar-brand" href="#">
+    <a class="navbar-brand" href="./">
       <span class="brand-name">CoFold</span>
       <span class="brand-year"> Summit</span>
     </a>
+    <div class="cf-year-tabs order-lg-last ms-lg-3" role="navigation" aria-label="Summit year">
+      <a class="cf-year-tab active" href="./" aria-current="page">2027</a>
+      <a class="cf-year-tab" href="./2026/">2026</a>
+    </div>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
             aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
@@ -29,10 +38,9 @@
       <ul class="navbar-nav ms-auto">
         <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
         <li class="nav-item"><a class="nav-link" href="#speakers">Speakers</a></li>
-        <li class="nav-item"><a class="nav-link" href="#sessions">Sessions</a></li>
         <li class="nav-item"><a class="nav-link" href="#agenda">Agenda</a></li>
-        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
         <li class="nav-item"><a class="nav-link" href="#organizers">Organizers</a></li>
+        <li class="nav-item"><a class="nav-link" href="#past-summits">Past Summits</a></li>
       </ul>
     </div>
   </div>
@@ -40,25 +48,28 @@
 
 
 <!-- ═══════════════════════════════════════════════════════
-     HERO  —  group-photo waving (DSCF6330) as background
+     HERO
+     Countdown target date lives in data-countdown below (YYYY-MM-DD).
+     The number shown before JavaScript runs is a fallback only.
 ═══════════════════════════════════════════════════════ -->
 <section class="cf-hero">
   <div class="cf-hero-bg"></div>
   <div class="cf-hero-glow"></div>
   <div class="cf-hero-content text-white">
 
-    <div class="cf-hero-badge">May 2026 &middot; Barcelona, Spain</div>
+    <div class="cf-hero-badge">July 2027 &middot; Boston, MA</div>
     <h1 class="cf-hero-title">CoFold Summit</h1>
     <p class="cf-hero-subtitle">Annual Summit on Open-Source Co-Folding Methods<br>in Structural Biology &amp; Drug Discovery</p>
+    <p class="cf-hero-venue"><i class="far fa-calendar-alt me-2"></i>Thursday, July 15, 2027 (tentative) &middot; Venue to be announced</p>
 
     <div class="cf-hero-stats">
       <div class="cf-stat">
-        <div class="cf-stat-num">12</div>
-        <div class="cf-stat-label">Speakers</div>
+        <div class="cf-stat-num" data-countdown="2027-07-15" data-countdown-label="countdownLabel">227</div>
+        <div class="cf-stat-label" id="countdownLabel">Days to Go</div>
       </div>
       <div class="cf-stat">
-        <div class="cf-stat-num">0</div>
-        <div class="cf-stat-label">Days Remaining</div>
+        <div class="cf-stat-num">12</div>
+        <div class="cf-stat-label">Speakers</div>
       </div>
       <div class="cf-stat">
         <div class="cf-stat-num">4</div>
@@ -72,7 +83,7 @@
 
     <div class="d-flex gap-3 justify-content-center flex-wrap">
       <a href="#agenda" class="btn cf-btn px-4">View Program</a>
-      <a href="#gallery" class="btn cf-btn px-4">Photo Gallery</a>
+      <a href="./2026/" class="btn cf-btn-outline px-4">2026 Highlights</a>
     </div>
   </div>
 </section>
@@ -89,7 +100,7 @@
         <h2>About the CoFold Summit</h2>
         <p class="lead">The CoFold Summit is an annual gathering of leading researchers advancing open-source computational structural biology.</p>
         <p>Organized by the <strong>OpenFold Consortium</strong> and hosted by the <strong>Open Molecular Software Foundation (OMSF)</strong>, the Summit brings together scientists from academia and industry to share the latest advances in co-folding methods, protein structure prediction, and AI-driven drug discovery.</p>
-        <p>The 2026 CoFold Summit featured four sessions spanning foundation models, property prediction, drug discovery applications, and emerging architectures — with expert panels and a networking reception in Barcelona.</p>
+        <p>The 2027 CoFold Summit comes to <strong>Boston</strong> in July. Speakers, session topics, and venue details will be announced here as they are confirmed. <a href="./2026/">See the program from the 2026 Summit in Barcelona.</a></p>
         <a href="https://openfold.io" class="btn cf-btn mt-2" target="_blank" rel="noopener">
           Learn About OpenFold
         </a>
@@ -134,61 +145,49 @@
 
 
 <!-- ═══════════════════════════════════════════════════════
-     SPEAKERS — organized by session
-     Conference photos used for all speakers with local photos.
-     Placeholder SVG shown for Yi Zhou and Nate Gruver until photos are provided.
+     SPEAKERS — placeholders until speakers are confirmed.
+     To announce a speaker, replace a "speaker-tbd" card with a
+     regular speaker card (see README), and remove "speaker-tbd".
 ═══════════════════════════════════════════════════════ -->
 <section id="speakers" class="py-5">
   <div class="container">
     <h2 class="text-center">Speakers</h2>
-    <p class="text-center text-muted mb-5">Twelve researchers from academia and industry across four sessions</p>
+    <p class="text-center text-muted mb-5">Twelve speakers across four sessions &mdash; to be announced</p>
 
     <!-- ─── Session 1 ──────────────────────────────────── -->
     <h4 class="session-section-heading mb-4">
       <span class="session-badge badge-talk me-2" style="font-size:.8rem">Session 1</span>
-      Foundation Models: Past, Present, and Future
+      Topic to be announced
     </h4>
     <div class="row g-4 justify-content-center mb-5">
 
       <div class="col-sm-6 col-md-4 col-lg-3">
-        <div class="speaker-card h-100 text-center p-4">
+        <div class="speaker-card speaker-tbd h-100 text-center p-4">
           <div class="speaker-photo-md mx-auto mb-3">
-            <img loading="lazy" decoding="async" src="./assets/speakers/adrian-stecula.jpg" alt="Adrian Stecula"
-                 onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
+            <img loading="lazy" decoding="async" src="./assets/images/speaker-placeholder.svg" alt="">
           </div>
-          <h5 class="mb-1">Adrian Stecula, PhD</h5>
-          <p class="text-muted small mb-0">Isomorphic Labs</p>
-          <a href="https://www.linkedin.com/in/stecula/" target="_blank" rel="noopener" class="linkedin-link" aria-label="Adrian Stecula on LinkedIn">
-            <i class="fab fa-linkedin"></i>
-          </a>
+          <h5 class="mb-1">Speaker TBA</h5>
+          <p class="text-muted small mb-0">To be announced</p>
         </div>
       </div>
 
       <div class="col-sm-6 col-md-4 col-lg-3">
-        <div class="speaker-card h-100 text-center p-4">
+        <div class="speaker-card speaker-tbd h-100 text-center p-4">
           <div class="speaker-photo-md mx-auto mb-3">
-            <img loading="lazy" decoding="async" src="./assets/speakers/saro-passaro.jpg" alt="Saro Passaro"
-                 onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
+            <img loading="lazy" decoding="async" src="./assets/images/speaker-placeholder.svg" alt="">
           </div>
-          <h5 class="mb-1">Saro Passaro, PhD</h5>
-          <p class="text-muted small mb-0">Boltz</p>
-          <a href="https://www.linkedin.com/in/saro-passaro/" target="_blank" rel="noopener" class="linkedin-link" aria-label="Saro Passaro on LinkedIn">
-            <i class="fab fa-linkedin"></i>
-          </a>
+          <h5 class="mb-1">Speaker TBA</h5>
+          <p class="text-muted small mb-0">To be announced</p>
         </div>
       </div>
 
       <div class="col-sm-6 col-md-4 col-lg-3">
-        <div class="speaker-card h-100 text-center p-4">
+        <div class="speaker-card speaker-tbd h-100 text-center p-4">
           <div class="speaker-photo-md mx-auto mb-3">
-            <img loading="lazy" decoding="async" src="./assets/speakers/mohammed-alquraishi.jpg" alt="Mohammed AlQuraishi"
-                 onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
+            <img loading="lazy" decoding="async" src="./assets/images/speaker-placeholder.svg" alt="">
           </div>
-          <h5 class="mb-1">Mohammed AlQuraishi, PhD</h5>
-          <p class="text-muted small mb-0">OpenFold / Columbia University</p>
-          <a href="https://www.linkedin.com/in/alquraishi/" target="_blank" rel="noopener" class="linkedin-link" aria-label="Mohammed AlQuraishi on LinkedIn">
-            <i class="fab fa-linkedin"></i>
-          </a>
+          <h5 class="mb-1">Speaker TBA</h5>
+          <p class="text-muted small mb-0">To be announced</p>
         </div>
       </div>
 
@@ -197,49 +196,37 @@
     <!-- ─── Session 2 ──────────────────────────────────── -->
     <h4 class="session-section-heading mb-4">
       <span class="session-badge badge-talk me-2" style="font-size:.8rem">Session 2</span>
-      Beyond Structure: Predicting Affinity, Stability, and Other Properties
+      Topic to be announced
     </h4>
     <div class="row g-4 justify-content-center mb-5">
 
       <div class="col-sm-6 col-md-4 col-lg-3">
-        <div class="speaker-card h-100 text-center p-4">
+        <div class="speaker-card speaker-tbd h-100 text-center p-4">
           <div class="speaker-photo-md mx-auto mb-3">
-            <img loading="lazy" decoding="async" src="./assets/speakers/adam-lewis.jpg" alt="Adam Lewis"
-                 onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
+            <img loading="lazy" decoding="async" src="./assets/images/speaker-placeholder.svg" alt="">
           </div>
-          <h5 class="mb-1">Adam Lewis, PhD</h5>
-          <p class="text-muted small mb-0">SandboxAQ</p>
-          <a href="https://www.linkedin.com/in/adam-lewis-19126645/" target="_blank" rel="noopener" class="linkedin-link" aria-label="Adam Lewis on LinkedIn">
-            <i class="fab fa-linkedin"></i>
-          </a>
+          <h5 class="mb-1">Speaker TBA</h5>
+          <p class="text-muted small mb-0">To be announced</p>
         </div>
       </div>
 
       <div class="col-sm-6 col-md-4 col-lg-3">
-        <div class="speaker-card h-100 text-center p-4">
+        <div class="speaker-card speaker-tbd h-100 text-center p-4">
           <div class="speaker-photo-md mx-auto mb-3">
-            <img loading="lazy" decoding="async" src="./assets/speakers/fergus-imrie.jpg" alt="Fergus Imrie"
-                 onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
+            <img loading="lazy" decoding="async" src="./assets/images/speaker-placeholder.svg" alt="">
           </div>
-          <h5 class="mb-1">Fergus Imrie, PhD</h5>
-          <p class="text-muted small mb-0">University of Oxford</p>
-          <a href="https://www.linkedin.com/in/fergus-imrie/" target="_blank" rel="noopener" class="linkedin-link" aria-label="Fergus Imrie on LinkedIn">
-            <i class="fab fa-linkedin"></i>
-          </a>
+          <h5 class="mb-1">Speaker TBA</h5>
+          <p class="text-muted small mb-0">To be announced</p>
         </div>
       </div>
 
       <div class="col-sm-6 col-md-4 col-lg-3">
-        <div class="speaker-card h-100 text-center p-4">
+        <div class="speaker-card speaker-tbd h-100 text-center p-4">
           <div class="speaker-photo-md mx-auto mb-3">
-            <img loading="lazy" decoding="async" src="./assets/speakers/nate-gruver.jpg" alt="Nate Gruver"
-                 onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
+            <img loading="lazy" decoding="async" src="./assets/images/speaker-placeholder.svg" alt="">
           </div>
-          <h5 class="mb-1">Nate Gruver, PhD</h5>
-          <p class="text-muted small mb-0">Genesis Molecular AI</p>
-          <a href="https://www.linkedin.com/in/nate-gruver-bb0869117/" target="_blank" rel="noopener" class="linkedin-link" aria-label="Nate Gruver on LinkedIn">
-            <i class="fab fa-linkedin"></i>
-          </a>
+          <h5 class="mb-1">Speaker TBA</h5>
+          <p class="text-muted small mb-0">To be announced</p>
         </div>
       </div>
 
@@ -248,49 +235,37 @@
     <!-- ─── Session 3 ──────────────────────────────────── -->
     <h4 class="session-section-heading mb-4">
       <span class="session-badge badge-talk me-2" style="font-size:.8rem">Session 3</span>
-      Drug Discovery Applications: Where the Technology Really Hits
+      Topic to be announced
     </h4>
     <div class="row g-4 justify-content-center mb-5">
 
       <div class="col-sm-6 col-md-4 col-lg-3">
-        <div class="speaker-card h-100 text-center p-4">
+        <div class="speaker-card speaker-tbd h-100 text-center p-4">
           <div class="speaker-photo-md mx-auto mb-3">
-            <img loading="lazy" decoding="async" src="./assets/speakers/matt-wellborn.jpg" alt="Matt Wellborn"
-                 onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
+            <img loading="lazy" decoding="async" src="./assets/images/speaker-placeholder.svg" alt="">
           </div>
-          <h5 class="mb-1">Matt Wellborn, PhD</h5>
-          <p class="text-muted small mb-0">Iambic Therapeutics</p>
-          <a href="https://www.linkedin.com/in/matthew-welborn-06718269/" target="_blank" rel="noopener" class="linkedin-link" aria-label="Matt Wellborn on LinkedIn">
-            <i class="fab fa-linkedin"></i>
-          </a>
+          <h5 class="mb-1">Speaker TBA</h5>
+          <p class="text-muted small mb-0">To be announced</p>
         </div>
       </div>
 
       <div class="col-sm-6 col-md-4 col-lg-3">
-        <div class="speaker-card h-100 text-center p-4">
+        <div class="speaker-card speaker-tbd h-100 text-center p-4">
           <div class="speaker-photo-md mx-auto mb-3">
-            <img loading="lazy" decoding="async" src="./assets/speakers/victor-guallar.jpg" alt="Victor Guallar"
-                 onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
+            <img loading="lazy" decoding="async" src="./assets/images/speaker-placeholder.svg" alt="">
           </div>
-          <h5 class="mb-1">Victor Guallar, PhD</h5>
-          <p class="text-muted small mb-0">Nostrum Biodiscovery</p>
-          <a href="https://www.linkedin.com/in/victor-guallar-114a35a/" target="_blank" rel="noopener" class="linkedin-link" aria-label="Victor Guallar on LinkedIn">
-            <i class="fab fa-linkedin"></i>
-          </a>
+          <h5 class="mb-1">Speaker TBA</h5>
+          <p class="text-muted small mb-0">To be announced</p>
         </div>
       </div>
 
       <div class="col-sm-6 col-md-4 col-lg-3">
-        <div class="speaker-card h-100 text-center p-4">
+        <div class="speaker-card speaker-tbd h-100 text-center p-4">
           <div class="speaker-photo-md mx-auto mb-3">
-            <img loading="lazy" decoding="async" src="./assets/speakers/jose-gomez-tamayo.jpg" alt="Jose Carlos Gómez Tamayo"
-                 onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
+            <img loading="lazy" decoding="async" src="./assets/images/speaker-placeholder.svg" alt="">
           </div>
-          <h5 class="mb-1">Jose Carlos G&oacute;mez Tamayo, PhD</h5>
-          <p class="text-muted small mb-0">Janssen Pharmaceuticals</p>
-          <a href="https://www.linkedin.com/in/josecgt/" target="_blank" rel="noopener" class="linkedin-link" aria-label="Jose Carlos Gómez Tamayo on LinkedIn">
-            <i class="fab fa-linkedin"></i>
-          </a>
+          <h5 class="mb-1">Speaker TBA</h5>
+          <p class="text-muted small mb-0">To be announced</p>
         </div>
       </div>
 
@@ -299,287 +274,54 @@
     <!-- ─── Session 4 ──────────────────────────────────── -->
     <h4 class="session-section-heading mb-4">
       <span class="session-badge badge-talk me-2" style="font-size:.8rem">Session 4</span>
-      Emerging Models: More Efficient Models, Ternary Complexes, and Protein Design
+      Topic to be announced
     </h4>
     <div class="row g-4 justify-content-center">
 
       <div class="col-sm-6 col-md-4 col-lg-3">
-        <div class="speaker-card h-100 text-center p-4">
+        <div class="speaker-card speaker-tbd h-100 text-center p-4">
           <div class="speaker-photo-md mx-auto mb-3">
-            <img loading="lazy" decoding="async" src="./assets/speakers/daniele-grattarola.jpg" alt="Daniele Grattarola"
-                 onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
+            <img loading="lazy" decoding="async" src="./assets/images/speaker-placeholder.svg" alt="">
           </div>
-          <h5 class="mb-1">Daniele Grattarola, PhD</h5>
-          <p class="text-muted small mb-0">Proxima</p>
-          <a href="https://www.linkedin.com/in/danielegrattarola/" target="_blank" rel="noopener" class="linkedin-link" aria-label="Daniele Grattarola on LinkedIn">
-            <i class="fab fa-linkedin"></i>
-          </a>
+          <h5 class="mb-1">Speaker TBA</h5>
+          <p class="text-muted small mb-0">To be announced</p>
         </div>
       </div>
 
       <div class="col-sm-6 col-md-4 col-lg-3">
-        <div class="speaker-card h-100 text-center p-4">
+        <div class="speaker-card speaker-tbd h-100 text-center p-4">
           <div class="speaker-photo-md mx-auto mb-3">
-            <img loading="lazy" decoding="async" src="./assets/speakers/lifeng-qiao.jpg" alt="Lifeng Qiao"
-                 onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
+            <img loading="lazy" decoding="async" src="./assets/images/speaker-placeholder.svg" alt="">
           </div>
-          <h5 class="mb-1">Lifeng Qiao, PhD</h5>
-          <p class="text-muted small mb-0">IntelliFold</p>
-          <a href="https://www.linkedin.com/in/lifeng-qiao-a1b394323/" target="_blank" rel="noopener" class="linkedin-link" aria-label="Lifeng Qiao on LinkedIn">
-            <i class="fab fa-linkedin"></i>
-          </a>
+          <h5 class="mb-1">Speaker TBA</h5>
+          <p class="text-muted small mb-0">To be announced</p>
         </div>
       </div>
 
       <div class="col-sm-6 col-md-4 col-lg-3">
-        <div class="speaker-card h-100 text-center p-4">
+        <div class="speaker-card speaker-tbd h-100 text-center p-4">
           <div class="speaker-photo-md mx-auto mb-3">
-            <img loading="lazy" decoding="async" src="./assets/speakers/robin-rohm.jpg" alt="Robin Röhm"
-                 onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
+            <img loading="lazy" decoding="async" src="./assets/images/speaker-placeholder.svg" alt="">
           </div>
-          <h5 class="mb-1">Robin R&ouml;hm, PhD</h5>
-          <p class="text-muted small mb-0">Apheris</p>
-          <a href="https://www.linkedin.com/in/robinroehm/" target="_blank" rel="noopener" class="linkedin-link" aria-label="Robin Röhm on LinkedIn">
-            <i class="fab fa-linkedin"></i>
-          </a>
-        </div>
-      </div>
-
-    </div><!-- /session 4 row -->
-
-  </div>
-</section>
-
-
-<!-- ═══════════════════════════════════════════════════════
-     SESSIONS & PANELS
-═══════════════════════════════════════════════════════ -->
-<section id="sessions" class="py-5 bg-light">
-  <div class="container">
-    <h2 class="text-center">Sessions &amp; Panels</h2>
-    <p class="text-center text-muted mb-5">Expert-led discussions following each session&rsquo;s talks</p>
-
-    <!-- ─── Session Chairs ────────────────────────────── -->
-    <h3 class="mb-4">Session Chairs</h3>
-    <div class="row g-3 mb-5">
-
-      <div class="col-sm-6 col-lg-3">
-        <div class="chair-card d-flex align-items-center p-3 gap-3">
-          <div class="speaker-photo-sm">
-            <img loading="lazy" decoding="async" src="./assets/speakers/roope-soumalainen.jpg" alt="Roope Soumalainen"
-                 onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
-          </div>
-          <div>
-            <h6 class="mb-0">Roope Soumalainen, PhD</h6>
-            <small class="text-muted">AMD</small><br>
-            <span class="cf-session-label">Session 1</span>
-          </div>
-          <a href="https://www.linkedin.com/in/roopesuomalainen/" target="_blank" rel="noopener" class="d-none" aria-label="Roope Soumalainen on LinkedIn"></a>
-        </div>
-      </div>
-
-      <div class="col-sm-6 col-lg-3">
-        <div class="chair-card d-flex align-items-center p-3 gap-3">
-          <div class="speaker-photo-sm">
-            <img loading="lazy" decoding="async" src="./assets/speakers/robin-rohm.jpg" alt="Robin Röhm"
-                 onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
-          </div>
-          <div>
-            <h6 class="mb-0">Robin R&ouml;hm, PhD</h6>
-            <small class="text-muted">Apheris</small><br>
-            <span class="cf-session-label">Session 2</span>
-          </div>
-          <a href="https://www.linkedin.com/in/robinroehm/" target="_blank" rel="noopener" class="d-none" aria-label="Robin Röhm on LinkedIn"></a>
-        </div>
-      </div>
-
-      <div class="col-sm-6 col-lg-3">
-        <div class="chair-card d-flex align-items-center p-3 gap-3">
-          <div class="speaker-photo-sm">
-            <img loading="lazy" decoding="async" src="./assets/speakers/woody-sherman.jpg" alt="Woody Sherman"
-                 onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
-          </div>
-          <div>
-            <h6 class="mb-0">Woody Sherman, PhD</h6>
-            <small class="text-muted">PsiThera</small><br>
-            <span class="cf-session-label">Session 3</span>
-          </div>
-          <a href="https://www.linkedin.com/in/woodysherman/" target="_blank" rel="noopener" class="d-none" aria-label="Woody Sherman on LinkedIn"></a>
-        </div>
-      </div>
-
-      <div class="col-sm-6 col-lg-3">
-        <div class="chair-card d-flex align-items-center p-3 gap-3">
-          <div class="speaker-photo-sm">
-            <img loading="lazy" decoding="async" src="./assets/speakers/mallory-tollefson.jpg" alt="Mallory Tollefson"
-                 onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
-          </div>
-          <div>
-            <h6 class="mb-0">Mallory Tollefson, PhD</h6>
-            <small class="text-muted">OpenFold / OMSF</small><br>
-            <span class="cf-session-label">Session 4</span>
-          </div>
-          <a href="https://www.linkedin.com/in/mallory-tollefson-ph-d" target="_blank" rel="noopener" class="d-none" aria-label="Mallory Tollefson on LinkedIn"></a>
+          <h5 class="mb-1">Speaker TBA</h5>
+          <p class="text-muted small mb-0">To be announced</p>
         </div>
       </div>
 
     </div>
 
-    <!-- ─── Panel Discussions ─────────────────────────── -->
-    <h3 class="mb-4">Panel Discussions</h3>
-    <div class="row g-4">
-
-      <!-- Panel 1 -->
-      <div class="col-md-6">
-        <div class="panel-card p-4 h-100">
-          <span class="cf-badge mb-2 d-inline-block">Session 1 Panel</span>
-          <h5 class="mb-1">Foundation Models: Past, Present, and Future</h5>
-          <p class="text-muted small mb-3">A discussion on the trajectory of open biomolecular foundation models and what the next generation of tools should look like.</p>
-          <div class="d-flex flex-wrap gap-2 mb-3">
-            <div class="participant-chip d-flex align-items-center gap-2">
-              <div class="speaker-photo-xs">
-                <img loading="lazy" decoding="async" src="./assets/speakers/adrian-stecula.jpg" alt="Adrian Stecula"
-                     onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
-              </div>
-              <small>Adrian Stecula</small>
-            </div>
-            <div class="participant-chip d-flex align-items-center gap-2">
-              <div class="speaker-photo-xs">
-                <img loading="lazy" decoding="async" src="./assets/speakers/saro-passaro.jpg" alt="Saro Passaro"
-                     onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
-              </div>
-              <small>Saro Passaro</small>
-            </div>
-            <div class="participant-chip d-flex align-items-center gap-2">
-              <div class="speaker-photo-xs">
-                <img loading="lazy" decoding="async" src="./assets/speakers/mohammed-alquraishi.jpg" alt="Mohammed AlQuraishi"
-                     onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
-              </div>
-              <small>Mohammed AlQuraishi</small>
-            </div>
-          </div>
-          <small class="text-muted"><i class="fas fa-user-tie me-1"></i>Moderated by: Roope Soumalainen</small>
-        </div>
-      </div>
-
-      <!-- Panel 2 -->
-      <div class="col-md-6">
-        <div class="panel-card p-4 h-100">
-          <span class="cf-badge mb-2 d-inline-block">Session 2 Panel</span>
-          <h5 class="mb-1">Beyond Structure: Predicting Affinity, Stability, and Other Properties</h5>
-          <p class="text-muted small mb-3">How co-folding models are being extended to predict binding affinities, thermostability, and functional properties beyond 3D structure.</p>
-          <div class="d-flex flex-wrap gap-2 mb-3">
-            <div class="participant-chip d-flex align-items-center gap-2">
-              <div class="speaker-photo-xs">
-                <img loading="lazy" decoding="async" src="./assets/speakers/adam-lewis.jpg" alt="Adam Lewis"
-                     onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
-              </div>
-              <small>Adam Lewis</small>
-            </div>
-            <div class="participant-chip d-flex align-items-center gap-2">
-              <div class="speaker-photo-xs">
-                <img loading="lazy" decoding="async" src="./assets/speakers/fergus-imrie.jpg" alt="Fergus Imrie"
-                     onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
-              </div>
-              <small>Fergus Imrie</small>
-            </div>
-            <div class="participant-chip d-flex align-items-center gap-2">
-              <div class="speaker-photo-xs">
-                <img loading="lazy" decoding="async" src="./assets/speakers/nate-gruver.jpg" alt="Nate Gruver"
-                     onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
-              </div>
-              <small>Nate Gruver</small>
-            </div>
-          </div>
-          <small class="text-muted"><i class="fas fa-user-tie me-1"></i>Moderated by: Robin R&ouml;hm</small>
-        </div>
-      </div>
-
-      <!-- Panel 3 -->
-      <div class="col-md-6">
-        <div class="panel-card p-4 h-100">
-          <span class="cf-badge mb-2 d-inline-block">Session 3 Panel</span>
-          <h5 class="mb-1">Drug Discovery Applications: Where the Technology Really Hits</h5>
-          <p class="text-muted small mb-3">Practitioners from pharma and biotech discussing where co-folding tools are making a real impact in the drug discovery pipeline.</p>
-          <div class="d-flex flex-wrap gap-2 mb-3">
-            <div class="participant-chip d-flex align-items-center gap-2">
-              <div class="speaker-photo-xs">
-                <img loading="lazy" decoding="async" src="./assets/speakers/matt-wellborn.jpg" alt="Matt Wellborn"
-                     onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
-              </div>
-              <small>Matt Wellborn</small>
-            </div>
-            <div class="participant-chip d-flex align-items-center gap-2">
-              <div class="speaker-photo-xs">
-                <img loading="lazy" decoding="async" src="./assets/speakers/victor-guallar.jpg" alt="Victor Guallar"
-                     onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
-              </div>
-              <small>Victor Guallar</small>
-            </div>
-            <div class="participant-chip d-flex align-items-center gap-2">
-              <div class="speaker-photo-xs">
-                <img loading="lazy" decoding="async" src="./assets/speakers/jose-gomez-tamayo.jpg" alt="Jose Carlos Gómez Tamayo"
-                     onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
-              </div>
-              <small>J.C. G&oacute;mez Tamayo</small>
-            </div>
-          </div>
-          <small class="text-muted"><i class="fas fa-user-tie me-1"></i>Moderated by: Woody Sherman</small>
-        </div>
-      </div>
-
-      <!-- Panel 4 — Rachel Clune added, Frank DiMaio removed -->
-      <div class="col-md-6">
-        <div class="panel-card p-4 h-100">
-          <span class="cf-badge mb-2 d-inline-block">Session 4 Panel</span>
-          <h5 class="mb-1">Emerging Models: More Efficient Models, Ternary Complexes, and Protein Design</h5>
-          <p class="text-muted small mb-3">The next frontier: lighter architectures, multi-body complex prediction, and the convergence of structure prediction with protein design.</p>
-          <div class="d-flex flex-wrap gap-2 mb-3">
-            <div class="participant-chip d-flex align-items-center gap-2">
-              <div class="speaker-photo-xs">
-                <img loading="lazy" decoding="async" src="./assets/speakers/daniele-grattarola.jpg" alt="Daniele Grattarola"
-                     onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
-              </div>
-              <small>Daniele Grattarola</small>
-            </div>
-            <div class="participant-chip d-flex align-items-center gap-2">
-              <div class="speaker-photo-xs">
-                <img loading="lazy" decoding="async" src="./assets/speakers/lifeng-qiao.jpg" alt="Lifeng Qiao"
-                     onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
-              </div>
-              <small>Lifeng Qiao</small>
-            </div>
-            <div class="participant-chip d-flex align-items-center gap-2">
-              <div class="speaker-photo-xs">
-                <img loading="lazy" decoding="async" src="./assets/speakers/robin-rohm.jpg" alt="Robin Röhm"
-                     onerror="this.onerror=null;this.src='./assets/images/speaker-placeholder.svg'">
-              </div>
-              <small>Robin R&ouml;hm</small>
-            </div>
-            <div class="participant-chip d-flex align-items-center gap-2">
-              <div class="speaker-photo-xs">
-                <img loading="lazy" decoding="async" src="./assets/images/speaker-placeholder.svg" alt="Rachel Clune">
-              </div>
-              <small>Rachel Clune</small>
-            </div>
-          </div>
-          <small class="text-muted"><i class="fas fa-user-tie me-1"></i>Moderated by: Mallory Tollefson</small>
-        </div>
-      </div>
-
-    </div><!-- /panels row -->
   </div>
 </section>
 
 
 <!-- ═══════════════════════════════════════════════════════
-     AGENDA — real schedule from CoFold_Summit_Agenda.docx
-     Frank DiMaio removed (illness). Rachel Clune added to Panel 4.
+     AGENDA — generic one-day template; times are placeholders.
 ═══════════════════════════════════════════════════════ -->
-<section id="agenda" class="py-5">
+<section id="agenda" class="py-5 bg-light">
   <div class="container">
     <h2 class="text-center">Program Agenda</h2>
-    <p class="text-center text-muted mb-4">CoFold Summit &mdash; Barcelona, Spain &mdash; May 2026</p>
+    <p class="text-center text-muted mb-4">CoFold Summit &mdash; Boston, MA &mdash; Thursday, July 15, 2027 (tentative)<br>
+      <small>Draft schedule. Sessions, speakers, and times are subject to change.</small></p>
 
     <div class="d-flex flex-wrap gap-2 justify-content-center mb-5">
       <span class="session-badge badge-talk">Talk</span>
@@ -600,39 +342,38 @@
         <tbody>
 
           <tr>
-            <td colspan="4" class="fw-bold text-white"
-                style="background:linear-gradient(90deg,#1a3a5c,#2f9ddb);padding:.7rem 1rem;font-family:'Abril Fatface',serif;letter-spacing:.5px">
-              Session 1 &mdash; Foundation Models: Past, Present, and Future
+            <td colspan="4" class="agenda-session-header">
+              Session 1 &mdash; Topic to be announced
             </td>
           </tr>
           <tr class="row-opening">
             <td>9:00 am</td>
             <td><strong>Session Chair Welcome</strong></td>
-            <td>Roope Soumalainen</td>
-            <td>AMD</td>
+            <td class="text-muted">Session Chair TBA</td>
+            <td class="text-muted">&mdash;</td>
           </tr>
           <tr class="row-talk">
             <td>9:05 am</td>
             <td><span class="session-badge badge-talk">Talk</span></td>
-            <td>Adrian Stecula</td>
-            <td>Isomorphic Labs</td>
+            <td class="text-muted">Speaker TBA</td>
+            <td class="text-muted">&mdash;</td>
           </tr>
           <tr class="row-talk">
             <td>9:30 am</td>
             <td><span class="session-badge badge-talk">Talk</span></td>
-            <td>Saro Passaro</td>
-            <td>Boltz</td>
+            <td class="text-muted">Speaker TBA</td>
+            <td class="text-muted">&mdash;</td>
           </tr>
           <tr class="row-talk">
             <td>9:55 am</td>
             <td><span class="session-badge badge-talk">Talk</span></td>
-            <td>Mohammed AlQuraishi</td>
-            <td>OpenFold</td>
+            <td class="text-muted">Speaker TBA</td>
+            <td class="text-muted">&mdash;</td>
           </tr>
           <tr class="row-panel">
             <td>10:20 am</td>
             <td><span class="session-badge badge-panel">Panel</span> Panel discussion with session speakers</td>
-            <td colspan="2">Stecula &middot; Passaro &middot; AlQuraishi<br><small class="text-muted">Moderated by Soumalainen</small></td>
+            <td colspan="2" class="text-muted">Panelists &amp; moderator TBA</td>
           </tr>
 
           <tr class="row-break">
@@ -641,39 +382,38 @@
           </tr>
 
           <tr>
-            <td colspan="4" class="fw-bold text-white"
-                style="background:linear-gradient(90deg,#1a3a5c,#2f9ddb);padding:.7rem 1rem;font-family:'Abril Fatface',serif;letter-spacing:.5px">
-              Session 2 &mdash; Beyond Structure: Predicting Affinity, Stability, and Other Properties
+            <td colspan="4" class="agenda-session-header">
+              Session 2 &mdash; Topic to be announced
             </td>
           </tr>
           <tr class="row-opening">
             <td>11:00 am</td>
             <td><strong>Session Chair Welcome</strong></td>
-            <td>Robin R&ouml;hm</td>
-            <td>Apheris</td>
+            <td class="text-muted">Session Chair TBA</td>
+            <td class="text-muted">&mdash;</td>
           </tr>
           <tr class="row-talk">
             <td>11:05 am</td>
             <td><span class="session-badge badge-talk">Talk</span></td>
-            <td>Adam Lewis</td>
-            <td>SandboxAQ</td>
+            <td class="text-muted">Speaker TBA</td>
+            <td class="text-muted">&mdash;</td>
           </tr>
           <tr class="row-talk">
             <td>11:30 am</td>
             <td><span class="session-badge badge-talk">Talk</span></td>
-            <td>Fergus Imrie</td>
-            <td>University of Oxford</td>
+            <td class="text-muted">Speaker TBA</td>
+            <td class="text-muted">&mdash;</td>
           </tr>
           <tr class="row-talk">
             <td>11:55 am</td>
             <td><span class="session-badge badge-talk">Talk</span></td>
-            <td>Nate Gruver</td>
-            <td>Genesis Molecular AI</td>
+            <td class="text-muted">Speaker TBA</td>
+            <td class="text-muted">&mdash;</td>
           </tr>
           <tr class="row-panel">
             <td>12:20 pm</td>
             <td><span class="session-badge badge-panel">Panel</span> Panel discussion with session speakers</td>
-            <td colspan="2">Lewis &middot; Imrie &middot; Gruver<br><small class="text-muted">Moderated by R&ouml;hm</small></td>
+            <td colspan="2" class="text-muted">Panelists &amp; moderator TBA</td>
           </tr>
 
           <tr class="row-break">
@@ -682,39 +422,38 @@
           </tr>
 
           <tr>
-            <td colspan="4" class="fw-bold text-white"
-                style="background:linear-gradient(90deg,#1a3a5c,#2f9ddb);padding:.7rem 1rem;font-family:'Abril Fatface',serif;letter-spacing:.5px">
-              Session 3 &mdash; Drug Discovery Applications: Where the Technology Really Hits
+            <td colspan="4" class="agenda-session-header">
+              Session 3 &mdash; Topic to be announced
             </td>
           </tr>
           <tr class="row-opening">
             <td>2:00 pm</td>
             <td><strong>Session Chair Welcome</strong></td>
-            <td>Woody Sherman</td>
-            <td>PsiThera</td>
+            <td class="text-muted">Session Chair TBA</td>
+            <td class="text-muted">&mdash;</td>
           </tr>
           <tr class="row-talk">
             <td>2:05 pm</td>
             <td><span class="session-badge badge-talk">Talk</span></td>
-            <td>Matt Wellborn</td>
-            <td>Iambic Therapeutics</td>
+            <td class="text-muted">Speaker TBA</td>
+            <td class="text-muted">&mdash;</td>
           </tr>
           <tr class="row-talk">
-            <td>2:25 pm</td>
+            <td>2:30 pm</td>
             <td><span class="session-badge badge-talk">Talk</span></td>
-            <td>Victor Guallar</td>
-            <td>Nostrum Biodiscovery</td>
+            <td class="text-muted">Speaker TBA</td>
+            <td class="text-muted">&mdash;</td>
           </tr>
           <tr class="row-talk">
-            <td>2:45 pm</td>
+            <td>2:55 pm</td>
             <td><span class="session-badge badge-talk">Talk</span></td>
-            <td>Jose Carlos G&oacute;mez Tamayo</td>
-            <td>Janssen Pharmaceuticals</td>
+            <td class="text-muted">Speaker TBA</td>
+            <td class="text-muted">&mdash;</td>
           </tr>
           <tr class="row-panel">
-            <td>3:25 pm</td>
+            <td>3:20 pm</td>
             <td><span class="session-badge badge-panel">Panel</span> Panel discussion with session speakers</td>
-            <td colspan="2">Wellborn &middot; Guallar &middot; G&oacute;mez Tamayo<br><small class="text-muted">Moderated by Sherman</small></td>
+            <td colspan="2" class="text-muted">Panelists &amp; moderator TBA</td>
           </tr>
 
           <tr class="row-break">
@@ -723,136 +462,50 @@
           </tr>
 
           <tr>
-            <td colspan="4" class="fw-bold text-white"
-                style="background:linear-gradient(90deg,#1a3a5c,#2f9ddb);padding:.7rem 1rem;font-family:'Abril Fatface',serif;letter-spacing:.5px">
-              Session 4 &mdash; Emerging Models: More Efficient Models, Ternary Complexes, and Protein Design
+            <td colspan="4" class="agenda-session-header">
+              Session 4 &mdash; Topic to be announced
             </td>
           </tr>
           <tr class="row-opening">
             <td>4:10 pm</td>
             <td><strong>Session Chair Welcome</strong></td>
-            <td>Mallory Tollefson</td>
-            <td>OpenFold / OMSF</td>
+            <td class="text-muted">Session Chair TBA</td>
+            <td class="text-muted">&mdash;</td>
           </tr>
           <tr class="row-talk">
             <td>4:15 pm</td>
             <td><span class="session-badge badge-talk">Talk</span></td>
-            <td>Daniele Grattarola</td>
-            <td>Proxima</td>
+            <td class="text-muted">Speaker TBA</td>
+            <td class="text-muted">&mdash;</td>
           </tr>
           <tr class="row-talk">
-            <td>4:35 pm</td>
+            <td>4:40 pm</td>
             <td><span class="session-badge badge-talk">Talk</span></td>
-            <td>Lifeng Qiao</td>
-            <td>IntelliFold</td>
+            <td class="text-muted">Speaker TBA</td>
+            <td class="text-muted">&mdash;</td>
           </tr>
           <tr class="row-talk">
-            <td>4:55 pm</td>
+            <td>5:05 pm</td>
             <td><span class="session-badge badge-talk">Talk</span></td>
-            <td>Robin R&ouml;hm</td>
-            <td>Apheris</td>
+            <td class="text-muted">Speaker TBA</td>
+            <td class="text-muted">&mdash;</td>
           </tr>
           <tr class="row-panel">
-            <td>5:35 pm</td>
+            <td>5:30 pm</td>
             <td><span class="session-badge badge-panel">Panel</span> Panel discussion with session speakers</td>
-            <td colspan="2">Grattarola &middot; Qiao &middot; R&ouml;hm &middot; Clune<br><small class="text-muted">Moderated by Tollefson</small></td>
+            <td colspan="2" class="text-muted">Panelists &amp; moderator TBA</td>
           </tr>
 
           <tr style="background:#e8f5e9 !important">
             <td>6:00 pm</td>
             <td colspan="3">
-              <strong>Conference Reception</strong> &mdash; Light food &amp; drinks<br>
-              <small><i class="fas fa-map-marker-alt me-1"></i>
-                Limbo &middot; Pla&ccedil;a de Sant Agust&iacute; 3, 08001 Barcelona
-              </small>
+              <strong>Conference Reception</strong><br>
+              <small><i class="fas fa-map-marker-alt me-1"></i>Boston, MA &middot; Venue to be announced</small>
             </td>
           </tr>
 
         </tbody>
       </table>
-    </div>
-  </div>
-</section>
-
-
-<!-- ═══════════════════════════════════════════════════════
-     PHOTO GALLERY
-═══════════════════════════════════════════════════════ -->
-<section id="gallery" class="py-5 bg-light">
-  <div class="container">
-    <h2 class="text-center">Photo Gallery</h2>
-    <p class="text-center text-muted mb-5">Moments from the CoFold Summit in Barcelona</p>
-
-    <!-- Collage — featured -->
-    <div class="mb-4 text-center">
-      <img loading="lazy" decoding="async" src="./assets/venue/cofold_collage.jpeg" width="1280" height="720"
-           alt="CoFold Summit Collage — Barcelona 2026"
-           class="gallery-group-photo cf-lightbox-trigger"
-           onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-      <div class="gallery-group-placeholder" style="display:none">
-        <i class="fas fa-images fa-3x mb-3"></i>
-        <p class="mb-1 fw-bold">Collage</p>
-      </div>
-    </div>
-
-    <!-- Venue & Session Photo Grid -->
-    <div class="gallery-grid">
-      <div class="gallery-item">
-        <img loading="lazy" decoding="async" src="./assets/venue/group-photo.jpg" data-full="./assets/venue/group-photo-full.jpg" alt="CoFold Summit Group Photo — Barcelona 2026"
-             class="cf-lightbox-trigger"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-        <div class="gallery-item-placeholder" style="display:none">
-          <i class="fas fa-camera fa-2x mb-2"></i><small>group-photo.jpg</small>
-        </div>
-      </div>
-      <div class="gallery-item">
-        <img loading="lazy" decoding="async" src="./assets/venue/venue1.jpg" data-full="./assets/venue/venue1-full.jpg" alt="Conference venue"
-             class="cf-lightbox-trigger"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-        <div class="gallery-item-placeholder" style="display:none">
-          <i class="fas fa-camera fa-2x mb-2"></i><small>venue1.jpg</small>
-        </div>
-      </div>
-      <div class="gallery-item">
-        <img loading="lazy" decoding="async" src="./assets/venue/venue2.jpg" data-full="./assets/venue/venue2-full.jpg" alt="Conference venue"
-             class="cf-lightbox-trigger"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-        <div class="gallery-item-placeholder" style="display:none">
-          <i class="fas fa-camera fa-2x mb-2"></i><small>venue2.jpg</small>
-        </div>
-      </div>
-      <div class="gallery-item">
-        <img loading="lazy" decoding="async" src="./assets/venue/venue3.jpg" data-full="./assets/venue/venue3-full.jpg" alt="Conference venue"
-             class="cf-lightbox-trigger"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-        <div class="gallery-item-placeholder" style="display:none">
-          <i class="fas fa-camera fa-2x mb-2"></i><small>venue3.jpg</small>
-        </div>
-      </div>
-      <div class="gallery-item">
-        <img loading="lazy" decoding="async" src="./assets/venue/session1.jpg" data-full="./assets/venue/session1-full.jpg" alt="Session in progress"
-             class="cf-lightbox-trigger"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-        <div class="gallery-item-placeholder" style="display:none">
-          <i class="fas fa-camera fa-2x mb-2"></i><small>session1.jpg</small>
-        </div>
-      </div>
-      <div class="gallery-item">
-        <img loading="lazy" decoding="async" src="./assets/venue/session2.jpg" data-full="./assets/venue/session2-full.jpg" alt="Session in progress"
-             class="cf-lightbox-trigger"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-        <div class="gallery-item-placeholder" style="display:none">
-          <i class="fas fa-camera fa-2x mb-2"></i><small>session2.jpg</small>
-        </div>
-      </div>
-      <div class="gallery-item">
-        <img loading="lazy" decoding="async" src="./assets/venue/networking.jpg" data-full="./assets/venue/networking-full.jpg" alt="Networking reception"
-             class="cf-lightbox-trigger"
-             onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-        <div class="gallery-item-placeholder" style="display:none">
-          <i class="fas fa-camera fa-2x mb-2"></i><small>networking.jpg</small>
-        </div>
-      </div>
     </div>
   </div>
 </section>
@@ -951,24 +604,35 @@
     </div>
 
     <!-- Sponsors -->
-    <h4 class="mb-4 text-center">Sponsored By</h4>
-    <div class="row justify-content-center align-items-center g-4 text-center">
-      <div class="col-auto">
-        <img loading="lazy" decoding="async" src="./assets/images/sponsor-amd.png" alt="AMD" style="max-height:50px;max-width:140px;">
-      </div>
-      <div class="col-auto">
-        <img loading="lazy" decoding="async" src="./assets/images/sponsor-apheris.png" alt="Apheris" style="max-height:50px;max-width:140px;">
-      </div>
-      <div class="col-auto">
-        <img loading="lazy" decoding="async" src="./assets/images/sponsor-sandbox.png" alt="SandboxAQ" style="max-height:50px;max-width:140px;">
+    <h4 class="mb-3 text-center">Sponsors</h4>
+    <p class="text-center text-muted mb-0">2027 sponsors will be announced soon. Interested in sponsoring?
+      Get in touch through <a href="https://openfold.io" target="_blank" rel="noopener">openfold.io</a>.</p>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════
+     PAST SUMMITS — add a card here for each archived year.
+═══════════════════════════════════════════════════════ -->
+<section id="past-summits" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center">Past Summits</h2>
+    <p class="text-center text-muted mb-5">Speakers, programs, and photos from previous years</p>
+
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-8 col-lg-6">
+        <a href="./2026/" class="past-summit-card d-block text-decoration-none">
+          <img loading="lazy" decoding="async" src="./assets/venue/cofold_collage.jpeg" width="1280" height="720"
+               alt="Photo collage from the 2026 CoFold Summit in Barcelona">
+          <div class="p-4">
+            <span class="cf-badge mb-2 d-inline-block">May 2026</span>
+            <h4 class="mb-1">CoFold Summit 2026 &middot; Barcelona</h4>
+            <p class="text-muted small mb-0">12 speakers &middot; 4 sessions &middot; 4 panels</p>
+          </div>
+        </a>
       </div>
     </div>
-
-    <div class="text-center mt-5">
-      <a href="https://omsf.io" class="btn cf-btn me-3" target="_blank" rel="noopener">Visit OMSF</a>
-      <a href="https://openfold.io" class="btn cf-btn" target="_blank" rel="noopener">Visit OpenFold</a>
-    </div>
-
   </div>
 </section>
 
@@ -990,9 +654,8 @@
         <ul class="list-unstyled">
           <li><a href="#about">About</a></li>
           <li><a href="#speakers">Speakers</a></li>
-          <li><a href="#sessions">Sessions &amp; Panels</a></li>
           <li><a href="#agenda">Agenda</a></li>
-          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="./2026/">2026 Summit (Barcelona)</a></li>
           <li><a href="https://openfold.io" target="_blank" rel="noopener">OpenFold Consortium</a></li>
           <li><a href="https://omsf.io" target="_blank" rel="noopener">OMSF</a></li>
         </ul>
@@ -1047,106 +710,6 @@
   </div>
 </div>
 
-<script>
-(function () {
-  var modalEl = document.getElementById('personModal');
-
-  document.querySelectorAll('.speaker-card, .chair-card').forEach(function (card) {
-    card.addEventListener('click', function (e) {
-      if (e.target.closest('a')) return;
-
-      var img    = card.querySelector('img');
-      var nameEl = card.querySelector('h5, h6');
-      var liEl   = card.querySelector('a[href*="linkedin"]');
-
-      var affLines = [];
-      card.querySelectorAll('p.text-muted, small.text-muted').forEach(function (el) {
-        var t = el.textContent.trim();
-        if (t) affLines.push(t);
-      });
-
-      document.getElementById('personModalImg').src = img ? img.src : '';
-      document.getElementById('personModalImg').alt = img ? img.alt : '';
-      document.getElementById('personModalName').textContent = nameEl ? nameEl.textContent.trim() : '';
-      document.getElementById('personModalAffiliation').innerHTML = affLines.join('<br>');
-
-      var liBtn = document.getElementById('personModalLinkedin');
-      if (liEl) {
-        liBtn.href = liEl.href;
-        liBtn.style.display = '';
-      } else {
-        liBtn.style.display = 'none';
-      }
-
-      bootstrap.Modal.getOrCreateInstance(modalEl).show();
-    });
-  });
-})();
-</script>
-
-<!-- Lightbox overlay -->
-<div class="cf-lightbox" id="cfLightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
-  <button class="cf-lightbox-close" id="cfLightboxClose" aria-label="Close">&times;</button>
-  <img id="cfLightboxImg" src="" alt="">
-</div>
-
-<script>
-(function () {
-  var lb    = document.getElementById('cfLightbox');
-  var lbImg = document.getElementById('cfLightboxImg');
-  var lbClose = document.getElementById('cfLightboxClose');
-
-  // Tracks which image the lightbox is currently showing, so a slow full-size
-  // download can't overwrite a different photo the user opened in the meantime.
-  var generation = 0;
-
-  function openLightbox(thumbSrc, fullSrc, alt) {
-    var mine = ++generation;
-
-    // Show the already-downloaded thumbnail right away so the lightbox is never
-    // blank, then swap in the full-size file once it has finished loading.
-    lbImg.src = thumbSrc;
-    lbImg.alt = alt || '';
-    lb.classList.add('open');
-
-    if (!fullSrc || fullSrc === thumbSrc) return;
-
-    var hi = new Image();
-    hi.onload = function () {
-      if (mine === generation && lb.classList.contains('open')) lbImg.src = fullSrc;
-    };
-    // On failure the thumbnail simply stays up rather than leaving an empty modal.
-    hi.src = fullSrc;
-  }
-
-  function closeLightbox() {
-    generation++;
-    lb.classList.remove('open');
-    lbImg.src = '';
-  }
-
-  document.querySelectorAll('.cf-lightbox-trigger').forEach(function (img) {
-    img.addEventListener('click', function () {
-      openLightbox(this.src, this.dataset.full, this.alt);
-    });
-    // Warm the full-size file on hover so it is usually cached by click time.
-    img.addEventListener('mouseenter', function () {
-      if (this.dataset.full) new Image().src = this.dataset.full;
-    }, { once: true });
-  });
-
-  lbClose.addEventListener('click', function (e) {
-    e.stopPropagation();
-    closeLightbox();
-  });
-
-  lb.addEventListener('click', closeLightbox);
-  lbImg.addEventListener('click', function (e) { e.stopPropagation(); });
-
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') closeLightbox();
-  });
-})();
-</script>
+<script src="./assets/js/site.js"></script>
 </body>
 </html>
