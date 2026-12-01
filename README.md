@@ -20,42 +20,45 @@ Deployed at **cofold.org** via GitHub Pages.
 
 ```
 cofold/
-├── index.html              # Entire site (single page)
-├── custom.css              # All custom styles and theme variables
-├── CNAME                   # GitHub Pages custom domain
+├── index.html              # Current year's summit (2027, Boston) — the home page
+├── 2026/
+│   └── index.html          # Archived 2026 summit (Barcelona), served at /2026/
+├── favicon.ico             # Browser-tab icon (root copy for browsers that look there)
+├── custom.css              # All custom styles and theme variables (shared by every year)
+├── CNAME                   # Custom domain
 └── assets/
-    ├── images/
-    │   ├── speaker-placeholder.svg   # Fallback shown when a speaker photo is missing
-    │   ├── omsf-teal.svg             # OMSF logo (teal, sourced from omsf/omsf.github.io)
-    │   ├── omsf.png                  # OMSF logo (original green, kept for reference)
-    │   ├── sponsor-amd.png           # AMD sponsor logo
-    │   ├── sponsor-apheris.png       # Apheris sponsor logo
-    │   └── sponsor-sandbox.png       # SandboxAQ sponsor logo
-    ├── speakers/
-    │   └── firstname-lastname.jpg    # Speaker headshots (conference photos)
-    ├── venue/
-    │   ├── hero-bg.jpg               # Hero section background (group waving photo)
-    │   ├── group-photo.jpg           # Featured group photo in gallery
-    │   ├── group-photo-2.jpg         # Alternate group photo
-    │   ├── venue1-3.jpg              # Venue/courtyard photos
-    │   ├── session1-2.jpg            # Session-in-progress photos
-    │   └── networking.jpg            # Reception/networking photo
-    └── openFold-logo/                # OpenFold brand assets (black/blue/white, png/svg)
+    ├── js/site.js          # Shared JS: countdown, person modal, photo lightbox
+    ├── favicon/            # favicon.svg, favicon.ico, favicon-32x32.png, apple-touch-icon.png
+    ├── images/             # Logos, sponsor logos, speaker-placeholder.svg
+    ├── speakers/           # Speaker & organizer headshots (firstname-lastname.jpg)
+    ├── venue/              # Hero background + gallery photos
+    └── openFold-logo/      # OpenFold brand assets (black/blue/white, png/svg)
 ```
+
+Each year has its own page. The navbar on every page has **year tabs** (`.cf-year-tabs`) that link between them, and the home page has a **Past Summits** section with a card per archived year.
 
 ---
 
 ## Updating for Next Year's Summit
 
-### Changing the Year / Location
+### Rolling Over to a New Year (e.g. 2027 → 2028)
 
-Search `index.html` for the current year (`2026`) and city (`Barcelona`) and update all occurrences. Key spots:
+1. **Archive the current page.** Create a `2027/` folder and copy `index.html` into it as `2027/index.html`. In the copy:
+   - Change every `./assets/`, `./custom.css`, and `./favicon.ico` path to `../assets/`, `../custom.css`, `../favicon.ico`.
+   - Point the brand link and the year tabs at `../` (home) and `./` (this year).
+   - Add the yellow "You're viewing the archive" banner (copy it from `2026/index.html`).
+   - Remove the "Days to Go" countdown stat from the hero.
+2. **Add the new year's tab** to the `.cf-year-tabs` block on *every* page (home page and each archive). The active tab gets `class="cf-year-tab active"` and `aria-current="page"`.
+3. **Add a Past Summits card** for the year you just archived (in the `#past-summits` section of `index.html`).
+4. **Update the home page** for the new year: hero badge, date line, countdown date, About paragraph, agenda subtitle, `<title>` and `<meta name="description">`.
 
-- Hero badge: `May 2026 · Barcelona, Spain`
-- About section paragraph: `The 2026 CoFold Summit featured...`
-- Agenda subtitle
-- Gallery group photo alt text
-- Footer copyright year
+### Countdown
+
+The hero countdown is driven by `data-countdown="2027-07-15"` on the "Days to Go" number in `index.html`. Change that date when the event date is confirmed; the number between the tags (`227`) is only a fallback shown before JavaScript runs. On the event day the label reads "Happening Today".
+
+### Announcing Speakers (current year)
+
+Speaker slots on the home page are placeholder cards with the class `speaker-tbd` (dashed outline, not clickable). To announce a speaker, replace one of those cards with a regular speaker card (template below). Do the same in the agenda table: replace "Speaker TBA" and the affiliation `&mdash;` with the real values, and fill in each session's "Topic to be announced".
 
 ### Adding / Replacing Speakers
 
